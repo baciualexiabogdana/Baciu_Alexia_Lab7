@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BaciuAlexiaLab7")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+944dbecfd335b5c660c15af0546a8572544cf853")]
 [assembly: System.Reflection.AssemblyProductAttribute("BaciuAlexiaLab7")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BaciuAlexiaLab7")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

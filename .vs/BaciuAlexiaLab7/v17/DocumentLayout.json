@@ -1,0 +1,256 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|c:\\users\\bacilus\\source\\repos\\baciualexialab7\\baciualexialab7\\listpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|solutionrelative:baciualexialab7\\listpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|c:\\users\\bacilus\\source\\repos\\baciualexialab7\\baciualexialab7\\listpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|solutionrelative:baciualexialab7\\listpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|c:\\users\\bacilus\\source\\repos\\baciualexialab7\\baciualexialab7\\listentrypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|solutionrelative:baciualexialab7\\listentrypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|c:\\users\\bacilus\\source\\repos\\baciualexialab7\\baciualexialab7\\listentrypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|solutionrelative:baciualexialab7\\listentrypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|c:\\users\\bacilus\\source\\repos\\baciualexialab7\\baciualexialab7\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|solutionrelative:baciualexialab7\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|c:\\users\\bacilus\\source\\repos\\baciualexialab7\\baciualexialab7\\data\\shoppinglistdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|solutionrelative:baciualexialab7\\data\\shoppinglistdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|c:\\users\\bacilus\\source\\repos\\baciualexialab7\\baciualexialab7\\models\\shoplist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|solutionrelative:baciualexialab7\\models\\shoplist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|c:\\users\\bacilus\\source\\repos\\baciualexialab7\\baciualexialab7\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|solutionrelative:baciualexialab7\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|c:\\users\\bacilus\\source\\repos\\baciualexialab7\\baciualexialab7\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|solutionrelative:baciualexialab7\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|c:\\users\\bacilus\\source\\repos\\baciualexialab7\\baciualexialab7\\baciualexialab7.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|solutionrelative:baciualexialab7\\baciualexialab7.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|c:\\users\\bacilus\\source\\repos\\baciualexialab7\\baciualexialab7\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|solutionrelative:baciualexialab7\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|c:\\users\\bacilus\\source\\repos\\baciualexialab7\\baciualexialab7\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|solutionrelative:baciualexialab7\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|c:\\users\\bacilus\\source\\repos\\baciualexialab7\\baciualexialab7\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|solutionrelative:baciualexialab7\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|c:\\users\\bacilus\\source\\repos\\baciualexialab7\\baciualexialab7\\aboutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3E8EEC0C-0997-4A42-B814-1DE7CE79B0AA}|BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj|solutionrelative:baciualexialab7\\aboutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\ListPage.xaml.cs",
+              "RelativeDocumentMoniker": "BaciuAlexiaLab7\\ListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\ListPage.xaml.cs",
+              "RelativeToolTip": "BaciuAlexiaLab7\\ListPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:32:21.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\ListPage.xaml",
+              "RelativeDocumentMoniker": "BaciuAlexiaLab7\\ListPage.xaml",
+              "ToolTip": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\ListPage.xaml",
+              "RelativeToolTip": "BaciuAlexiaLab7\\ListPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T18:02:28.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ListEntryPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\ListEntryPage.xaml.cs",
+              "RelativeDocumentMoniker": "BaciuAlexiaLab7\\ListEntryPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\ListEntryPage.xaml.cs",
+              "RelativeToolTip": "BaciuAlexiaLab7\\ListEntryPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:01:41.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ListEntryPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\ListEntryPage.xaml",
+              "RelativeDocumentMoniker": "BaciuAlexiaLab7\\ListEntryPage.xaml",
+              "ToolTip": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\ListEntryPage.xaml",
+              "RelativeToolTip": "BaciuAlexiaLab7\\ListEntryPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T18:00:37.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\App.xaml.cs",
+              "RelativeDocumentMoniker": "BaciuAlexiaLab7\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\App.xaml.cs",
+              "RelativeToolTip": "BaciuAlexiaLab7\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T17:56:18.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShopList.cs",
+              "DocumentMoniker": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\Models\\ShopList.cs",
+              "RelativeDocumentMoniker": "BaciuAlexiaLab7\\Models\\ShopList.cs",
+              "ToolTip": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\Models\\ShopList.cs",
+              "RelativeToolTip": "BaciuAlexiaLab7\\Models\\ShopList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T17:55:15.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShoppingListDatabase.cs",
+              "DocumentMoniker": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\Data\\ShoppingListDatabase.cs",
+              "RelativeDocumentMoniker": "BaciuAlexiaLab7\\Data\\ShoppingListDatabase.cs",
+              "ToolTip": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\Data\\ShoppingListDatabase.cs",
+              "RelativeToolTip": "BaciuAlexiaLab7\\Data\\ShoppingListDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T17:55:14.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\App.xaml",
+              "RelativeDocumentMoniker": "BaciuAlexiaLab7\\App.xaml",
+              "ToolTip": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\App.xaml",
+              "RelativeToolTip": "BaciuAlexiaLab7\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T18:20:16.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\AppShell.xaml",
+              "RelativeDocumentMoniker": "BaciuAlexiaLab7\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\AppShell.xaml",
+              "RelativeToolTip": "BaciuAlexiaLab7\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T18:35:00.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BaciuAlexiaLab7",
+              "DocumentMoniker": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj",
+              "RelativeDocumentMoniker": "BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj",
+              "ToolTip": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj",
+              "RelativeToolTip": "BaciuAlexiaLab7\\BaciuAlexiaLab7.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T17:55:13.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\MainPage.xaml",
+              "RelativeDocumentMoniker": "BaciuAlexiaLab7\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\MainPage.xaml",
+              "RelativeToolTip": "BaciuAlexiaLab7\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T18:46:12.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "BaciuAlexiaLab7\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\MauiProgram.cs",
+              "RelativeToolTip": "BaciuAlexiaLab7\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:41:00.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "BaciuAlexiaLab7\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\AppShell.xaml.cs",
+              "RelativeToolTip": "BaciuAlexiaLab7\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:34:57.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AboutPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\AboutPage.xaml",
+              "RelativeDocumentMoniker": "BaciuAlexiaLab7\\AboutPage.xaml",
+              "ToolTip": "C:\\Users\\Bacilus\\source\\repos\\BaciuAlexiaLab7\\BaciuAlexiaLab7\\AboutPage.xaml",
+              "RelativeToolTip": "BaciuAlexiaLab7\\AboutPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T18:30:12.04Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -10,7 +10,7 @@
     <PackageArchitecture>x64</PackageArchitecture>
     <PackageIdentityName>com.companyname.baciualexialab7</PackageIdentityName>
     <PackageIdentityPublisher>CN=User Name</PackageIdentityPublisher>
-    <IntermediateOutputPath>C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\</IntermediateOutputPath>
+    <IntermediateOutputPath>C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\</IntermediateOutputPath>
     <RemoteDeploymentType>CopyToDevice</RemoteDeploymentType>
     <PackageRegistrationPath>
     </PackageRegistrationPath>
@@ -18,7 +18,7 @@
     <DeployOptionalPackages>false</DeployOptionalPackages>
     <WindowsSdkPath>
     </WindowsSdkPath>
-    <LayoutDir>C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\AppX</LayoutDir>
+    <LayoutDir>C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\AppX</LayoutDir>
     <RegisteredManifestChecksum>6DD37AD4889CFAB24CD34E04DEE35D0BA056D9DBE316672025DF57D709A2A511</RegisteredManifestChecksum>
     <RegisteredPackageMoniker>com.companyname.baciualexialab7_1.0.0.1_x64__9zz4h110yvjzm</RegisteredPackageMoniker>
     <RegisteredUserModeAppID>com.companyname.baciualexialab7_9zz4h110yvjzm!App</RegisteredUserModeAppID>
@@ -27,272 +27,272 @@
     <RegisteredVersion>1.0.0.1</RegisteredVersion>
   </PropertyGroup>
   <ItemGroup>
-    <AppXManifest Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\AppxManifest.xml">
+    <AppXManifest Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\AppxManifest.xml">
       <PackagePath>AppxManifest.xml</PackagePath>
       <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
-      <Modified>2025-11-23T18:47:38.913</Modified>
+      <Modified>2025-11-30T18:33:33.893</Modified>
     </AppXManifest>
   </ItemGroup>
   <ItemGroup>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\resources.pri">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\resources.pri">
       <PackagePath>resources.pri</PackagePath>
-      <Modified>2025-11-23T18:47:38.789</Modified>
+      <Modified>2025-11-30T18:33:33.719</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\BaciuAlexiaLab7.runtimeconfig.json">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\BaciuAlexiaLab7.runtimeconfig.json">
       <PackagePath>BaciuAlexiaLab7.runtimeconfig.json</PackagePath>
-      <Modified>2025-11-23T18:26:17.711</Modified>
+      <Modified>2025-11-30T18:33:33.512</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\BaciuAlexiaLab7.dll">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\BaciuAlexiaLab7.dll">
       <PackagePath>BaciuAlexiaLab7.dll</PackagePath>
-      <Modified>2025-11-23T18:47:37.852</Modified>
+      <Modified>2025-11-30T18:33:32.433</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\apphost.exe">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\apphost.exe">
       <PackagePath>BaciuAlexiaLab7.exe</PackagePath>
-      <Modified>2025-11-23T18:47:37.871</Modified>
+      <Modified>2025-11-30T18:33:32.490</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\Resources\Raw\AboutAssets.txt">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\Resources\Raw\AboutAssets.txt">
       <PackagePath>AboutAssets.txt</PackagePath>
       <Modified>2025-11-23T18:05:21.415</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-100.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-100.png">
       <PackagePath>splashSplashScreen.scale-100.png</PackagePath>
-      <Modified>2025-11-23T18:06:05.015</Modified>
+      <Modified>2025-11-23T18:55:47.669</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-125.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-125.png">
       <PackagePath>splashSplashScreen.scale-125.png</PackagePath>
-      <Modified>2025-11-23T18:06:05.026</Modified>
+      <Modified>2025-11-23T18:55:47.686</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-150.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-150.png">
       <PackagePath>splashSplashScreen.scale-150.png</PackagePath>
-      <Modified>2025-11-23T18:06:05.043</Modified>
+      <Modified>2025-11-23T18:55:47.718</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-200.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-200.png">
       <PackagePath>splashSplashScreen.scale-200.png</PackagePath>
-      <Modified>2025-11-23T18:06:05.068</Modified>
+      <Modified>2025-11-23T18:55:47.742</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-400.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-400.png">
       <PackagePath>splashSplashScreen.scale-400.png</PackagePath>
-      <Modified>2025-11-23T18:06:05.161</Modified>
+      <Modified>2025-11-23T18:55:47.835</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\f\OpenSans-Regular.ttf">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\f\OpenSans-Regular.ttf">
       <PackagePath>OpenSans-Regular.ttf</PackagePath>
       <Modified>2025-11-23T18:05:21.364</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\f\OpenSans-Semibold.ttf">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\f\OpenSans-Semibold.ttf">
       <PackagePath>OpenSans-Semibold.ttf</PackagePath>
       <Modified>2025-11-23T18:05:21.369</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appicon.ico">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appicon.ico">
       <PackagePath>appicon.ico</PackagePath>
-      <Modified>2025-11-23T18:39:09.354</Modified>
+      <Modified>2025-11-23T18:55:48.454</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-100.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-100.png">
       <PackagePath>appiconLargeTile.scale-100.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.344</Modified>
+      <Modified>2025-11-23T18:55:48.444</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-125.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-125.png">
       <PackagePath>appiconLargeTile.scale-125.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.344</Modified>
+      <Modified>2025-11-23T18:55:48.444</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-150.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-150.png">
       <PackagePath>appiconLargeTile.scale-150.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.344</Modified>
+      <Modified>2025-11-23T18:55:48.444</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-200.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-200.png">
       <PackagePath>appiconLargeTile.scale-200.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.343</Modified>
+      <Modified>2025-11-23T18:55:48.443</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-400.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-400.png">
       <PackagePath>appiconLargeTile.scale-400.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.343</Modified>
+      <Modified>2025-11-23T18:55:48.443</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-16.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-16.png">
       <PackagePath>appiconLogo.altform-lightunplated_targetsize-16.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.350</Modified>
+      <Modified>2025-11-23T18:55:48.450</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-24.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-24.png">
       <PackagePath>appiconLogo.altform-lightunplated_targetsize-24.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.350</Modified>
+      <Modified>2025-11-23T18:55:48.450</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-256.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-256.png">
       <PackagePath>appiconLogo.altform-lightunplated_targetsize-256.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.349</Modified>
+      <Modified>2025-11-23T18:55:48.449</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-32.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-32.png">
       <PackagePath>appiconLogo.altform-lightunplated_targetsize-32.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.349</Modified>
+      <Modified>2025-11-23T18:55:48.450</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-48.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-48.png">
       <PackagePath>appiconLogo.altform-lightunplated_targetsize-48.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.349</Modified>
+      <Modified>2025-11-23T18:55:48.449</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-16.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-16.png">
       <PackagePath>appiconLogo.altform-unplated_targetsize-16.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.351</Modified>
+      <Modified>2025-11-23T18:55:48.451</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-24.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-24.png">
       <PackagePath>appiconLogo.altform-unplated_targetsize-24.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.351</Modified>
+      <Modified>2025-11-23T18:55:48.451</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-256.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-256.png">
       <PackagePath>appiconLogo.altform-unplated_targetsize-256.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.350</Modified>
+      <Modified>2025-11-23T18:55:48.450</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-32.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-32.png">
       <PackagePath>appiconLogo.altform-unplated_targetsize-32.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.351</Modified>
+      <Modified>2025-11-23T18:55:48.451</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-48.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-48.png">
       <PackagePath>appiconLogo.altform-unplated_targetsize-48.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.350</Modified>
+      <Modified>2025-11-23T18:55:48.451</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-100.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-100.png">
       <PackagePath>appiconLogo.scale-100.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.353</Modified>
+      <Modified>2025-11-23T18:55:48.453</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-125.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-125.png">
       <PackagePath>appiconLogo.scale-125.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.353</Modified>
+      <Modified>2025-11-23T18:55:48.453</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-150.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-150.png">
       <PackagePath>appiconLogo.scale-150.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.353</Modified>
+      <Modified>2025-11-23T18:55:48.453</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-200.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-200.png">
       <PackagePath>appiconLogo.scale-200.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.353</Modified>
+      <Modified>2025-11-23T18:55:48.453</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-400.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-400.png">
       <PackagePath>appiconLogo.scale-400.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.352</Modified>
+      <Modified>2025-11-23T18:55:48.453</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-16.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-16.png">
       <PackagePath>appiconLogo.targetsize-16.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.352</Modified>
+      <Modified>2025-11-23T18:55:48.452</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-24.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-24.png">
       <PackagePath>appiconLogo.targetsize-24.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.352</Modified>
+      <Modified>2025-11-23T18:55:48.452</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-256.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-256.png">
       <PackagePath>appiconLogo.targetsize-256.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.351</Modified>
+      <Modified>2025-11-23T18:55:48.451</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-32.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-32.png">
       <PackagePath>appiconLogo.targetsize-32.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.352</Modified>
+      <Modified>2025-11-23T18:55:48.452</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-48.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-48.png">
       <PackagePath>appiconLogo.targetsize-48.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.352</Modified>
+      <Modified>2025-11-23T18:55:48.452</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-100.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-100.png">
       <PackagePath>appiconMediumTile.scale-100.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.347</Modified>
+      <Modified>2025-11-23T18:55:48.447</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-125.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-125.png">
       <PackagePath>appiconMediumTile.scale-125.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.346</Modified>
+      <Modified>2025-11-23T18:55:48.446</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-150.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-150.png">
       <PackagePath>appiconMediumTile.scale-150.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.346</Modified>
+      <Modified>2025-11-23T18:55:48.446</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-200.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-200.png">
       <PackagePath>appiconMediumTile.scale-200.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.346</Modified>
+      <Modified>2025-11-23T18:55:48.446</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-400.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-400.png">
       <PackagePath>appiconMediumTile.scale-400.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.346</Modified>
+      <Modified>2025-11-23T18:55:48.446</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-100.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-100.png">
       <PackagePath>appiconSmallTile.scale-100.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.348</Modified>
+      <Modified>2025-11-23T18:55:48.448</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-125.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-125.png">
       <PackagePath>appiconSmallTile.scale-125.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.347</Modified>
+      <Modified>2025-11-23T18:55:48.447</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-150.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-150.png">
       <PackagePath>appiconSmallTile.scale-150.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.347</Modified>
+      <Modified>2025-11-23T18:55:48.447</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-200.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-200.png">
       <PackagePath>appiconSmallTile.scale-200.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.347</Modified>
+      <Modified>2025-11-23T18:55:48.447</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-400.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-400.png">
       <PackagePath>appiconSmallTile.scale-400.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.347</Modified>
+      <Modified>2025-11-23T18:55:48.447</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-100.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-100.png">
       <PackagePath>appiconStoreLogo.scale-100.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.349</Modified>
+      <Modified>2025-11-23T18:55:48.449</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-125.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-125.png">
       <PackagePath>appiconStoreLogo.scale-125.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.349</Modified>
+      <Modified>2025-11-23T18:55:48.449</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-150.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-150.png">
       <PackagePath>appiconStoreLogo.scale-150.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.348</Modified>
+      <Modified>2025-11-23T18:55:48.448</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-200.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-200.png">
       <PackagePath>appiconStoreLogo.scale-200.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.348</Modified>
+      <Modified>2025-11-23T18:55:48.448</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-400.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-400.png">
       <PackagePath>appiconStoreLogo.scale-400.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.348</Modified>
+      <Modified>2025-11-23T18:55:48.448</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-100.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-100.png">
       <PackagePath>appiconWideTile.scale-100.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.345</Modified>
+      <Modified>2025-11-23T18:55:48.445</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-125.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-125.png">
       <PackagePath>appiconWideTile.scale-125.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.345</Modified>
+      <Modified>2025-11-23T18:55:48.445</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-150.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-150.png">
       <PackagePath>appiconWideTile.scale-150.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.345</Modified>
+      <Modified>2025-11-23T18:55:48.445</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-200.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-200.png">
       <PackagePath>appiconWideTile.scale-200.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.345</Modified>
+      <Modified>2025-11-23T18:55:48.445</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-400.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-400.png">
       <PackagePath>appiconWideTile.scale-400.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.344</Modified>
+      <Modified>2025-11-23T18:55:48.444</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-100.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-100.png">
       <PackagePath>dotnet_bot.scale-100.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.355</Modified>
+      <Modified>2025-11-23T18:55:48.455</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-125.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-125.png">
       <PackagePath>dotnet_bot.scale-125.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.354</Modified>
+      <Modified>2025-11-23T18:55:48.455</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-150.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-150.png">
       <PackagePath>dotnet_bot.scale-150.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.354</Modified>
+      <Modified>2025-11-23T18:55:48.454</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-200.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-200.png">
       <PackagePath>dotnet_bot.scale-200.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.354</Modified>
+      <Modified>2025-11-23T18:55:48.454</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-400.png">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-400.png">
       <PackagePath>dotnet_bot.scale-400.png</PackagePath>
-      <Modified>2025-11-23T18:39:09.354</Modified>
+      <Modified>2025-11-23T18:55:48.454</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\shop_list.scale-100.jpg">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\shop_list.scale-100.jpg">
       <PackagePath>shop_list.scale-100.jpg</PackagePath>
-      <Modified>2025-11-23T18:39:09.343</Modified>
+      <Modified>2025-11-23T18:55:48.443</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\Baciu_alexia_Lab2\Baciu_Alexia_Lab6\BaciuAlexiaLab7\BaciuAlexiaLab7\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\BaciuAlexiaLab7.deps.json">
+    <AppxPackagedFile Include="C:\Users\Bacilus\source\repos\BaciuAlexiaLab7\BaciuAlexiaLab7\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\BaciuAlexiaLab7.deps.json">
       <PackagePath>BaciuAlexiaLab7.deps.json</PackagePath>
-      <Modified>2025-11-23T18:47:38.622</Modified>
+      <Modified>2025-11-30T18:33:33.494</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\Bacilus\.nuget\packages\microsoft.windows.sdk.net.ref\10.0.19041.57\lib\net8.0\Microsoft.Windows.SDK.NET.dll">
       <PackagePath>Microsoft.Windows.SDK.NET.dll</PackagePath>
@@ -433,6 +433,22 @@
     <AppxPackagedFile Include="C:\Users\Bacilus\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.WindowsAppRuntime.Bootstrap.Net.dll">
       <PackagePath>Microsoft.WindowsAppRuntime.Bootstrap.Net.dll</PackagePath>
       <Modified>2024-08-01T22:37:28.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Bacilus\.nuget\packages\sqlite-net-pcl\1.9.172\lib\netstandard2.0\SQLite-net.dll">
+      <PackagePath>SQLite-net.dll</PackagePath>
+      <Modified>2024-03-27T22:22:26.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Bacilus\.nuget\packages\sqlitepclraw.bundle_green\2.1.2\lib\netstandard2.0\SQLitePCLRaw.batteries_v2.dll">
+      <PackagePath>SQLitePCLRaw.batteries_v2.dll</PackagePath>
+      <Modified>2022-09-18T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Bacilus\.nuget\packages\sqlitepclraw.core\2.1.2\lib\netstandard2.0\SQLitePCLRaw.core.dll">
+      <PackagePath>SQLitePCLRaw.core.dll</PackagePath>
+      <Modified>2022-09-18T19:26:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Bacilus\.nuget\packages\sqlitepclraw.provider.e_sqlite3\2.1.2\lib\net6.0-windows7.0\SQLitePCLRaw.provider.e_sqlite3.dll">
+      <PackagePath>SQLitePCLRaw.provider.e_sqlite3.dll</PackagePath>
+      <Modified>2022-09-18T19:27:06.000</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\Bacilus\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\ar\Microsoft.Maui.Controls.resources.dll">
       <PackagePath>ar\Microsoft.Maui.Controls.resources.dll</PackagePath>
@@ -577,6 +593,10 @@
     <AppxPackagedFile Include="C:\Users\Bacilus\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\runtimes\win10-x64\native\Microsoft.WindowsAppRuntime.Bootstrap.dll">
       <PackagePath>Microsoft.WindowsAppRuntime.Bootstrap.dll</PackagePath>
       <Modified>2024-06-25T19:48:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Bacilus\.nuget\packages\sqlitepclraw.lib.e_sqlite3\2.1.2\runtimes\win-x64\native\e_sqlite3.dll">
+      <PackagePath>e_sqlite3.dll</PackagePath>
+      <Modified>2022-09-18T19:20:44.000</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\Bacilus\.nuget\packages\microsoft.maui.controls.compatibility\8.0.100\lib\net8.0-windows10.0.19041\Microsoft.Maui.Controls.Compatibility.pri">
       <PackagePath>Microsoft.Maui.Controls.Compatibility.pri</PackagePath>
